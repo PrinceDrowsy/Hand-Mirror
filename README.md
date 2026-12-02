@@ -1,4 +1,4 @@
-# Hand Mirror - Character Creation Expansion
+# Hand Mirror/ReCustomize - Character Creation Expansion
 
 An expanded character creator for Echoes of Aincrad, in the spirit of RaceMenu, built so other mods can plug into it.
 
